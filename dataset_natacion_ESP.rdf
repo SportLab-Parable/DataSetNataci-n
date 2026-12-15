@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dbo="http://dbpedia.org/ontology/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:foaf="http://xmlns.com/foaf/0.1/"
+   xmlns:iptc="https://sportschema.org/ontologies/main/"
+   xmlns:os="http://www.urjc.es/mads/olympicswimming/ontology#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <!-- ===== DATOS ANOTADOS: ESP (2 filas) ===== -->
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/data/result/729">
+    <rdf:type rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingResult"/>
+    <iptc:participationBy rdf:resource="http://www.urjc.es/mads/olympicswimming/data/athlete/Mireia_Belmonte"/>
+    <iptc:participationIn rdf:resource="http://www.urjc.es/mads/olympicswimming/data/event/London2012_Women_800m_Freestyle"/>
+    <iptc:rank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</iptc:rank>
+    <os:resultTime rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT8M18.76S</os:resultTime>
+    <os:rawResult>00:08:18.760000</os:rawResult>
+    <os:sourceRowIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">729</os:sourceRowIndex>
+    <dcterms:source rdf:resource="https://www.kaggle.com/code/offvarun/olympicswimming"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/data/games/Rio2016">
+    <rdf:type rdf:resource="https://sportschema.org/ontologies/main/Competition"/>
+    <dcterms:title xml:lang="en">Rio 2016 Summer Olympics</dcterms:title>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2016</dcterms:date>
+    <iptc:location rdf:resource="http://dbpedia.org/resource/Rio_de_Janeiro"/>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/2016_Summer_Olympics"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/data/event/Rio2016_Women_200m_Butterfly">
+    <rdf:type rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingEvent"/>
+    <dcterms:title xml:lang="en">Women 200m Butterfly - Rio 2016</dcterms:title>
+    <dcterms:isPartOf rdf:resource="http://www.urjc.es/mads/olympicswimming/data/games/Rio2016"/>
+    <os:distanceInMeters rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</os:distanceInMeters>
+    <os:stroke rdf:resource="http://dbpedia.org/resource/Butterfly_stroke"/>
+    <os:isRelay rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</os:isRelay>
+    <os:eventGender>Women</os:eventGender>
+    <rdfs:seeAlso rdf:resource="http://dbpedia.org/resource/Swimming_at_the_2016_Summer_Olympics_%E2%80%93_Women%27s_200_metre_butterfly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/data/athlete/Mireia_Belmonte">
+    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdf:type rdf:resource="https://sportschema.org/ontologies/main/Individual"/>
+    <foaf:name>Mireia Belmonte</foaf:name>
+    <foaf:gender>female</foaf:gender>
+    <os:representsTeam rdf:resource="http://www.urjc.es/mads/olympicswimming/data/team/ESP"/>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/Mireia_Belmonte"/>
+    <owl:sameAs rdf:resource="http://es.dbpedia.org/resource/Mireia_Belmonte"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/data/result/336">
+    <rdf:type rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingResult"/>
+    <iptc:participationBy rdf:resource="http://www.urjc.es/mads/olympicswimming/data/athlete/Mireia_Belmonte"/>
+    <iptc:participationIn rdf:resource="http://www.urjc.es/mads/olympicswimming/data/event/Rio2016_Women_200m_Butterfly"/>
+    <iptc:rank rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</iptc:rank>
+    <os:resultTime rdf:datatype="http://www.w3.org/2001/XMLSchema#duration">PT2M4.85S</os:resultTime>
+    <os:rawResult>00:02:04.850000</os:rawResult>
+    <os:sourceRowIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">336</os:sourceRowIndex>
+    <dcterms:source rdf:resource="https://www.kaggle.com/code/offvarun/olympicswimming"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/data/event/London2012_Women_800m_Freestyle">
+    <rdf:type rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingEvent"/>
+    <dcterms:title xml:lang="en">Women 800m Freestyle - London 2012</dcterms:title>
+    <dcterms:isPartOf rdf:resource="http://www.urjc.es/mads/olympicswimming/data/games/London2012"/>
+    <os:distanceInMeters rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">800</os:distanceInMeters>
+    <os:stroke rdf:resource="http://dbpedia.org/resource/Freestyle_swimming"/>
+    <os:isRelay rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</os:isRelay>
+    <os:eventGender>Women</os:eventGender>
+    <rdfs:seeAlso rdf:resource="http://dbpedia.org/resource/Swimming_at_the_2012_Summer_Olympics_%E2%80%93_Women%27s_800_metre_freestyle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/data/team/ESP">
+    <rdf:type rdf:resource="https://sportschema.org/ontologies/main/Team"/>
+    <foaf:name xml:lang="en">Spain</foaf:name>
+    <foaf:name xml:lang="es">España</foaf:name>
+    <os:countryCode>ESP</os:countryCode>
+    <dbo:country rdf:resource="http://dbpedia.org/resource/Spain"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/data/games/London2012">
+    <rdf:type rdf:resource="https://sportschema.org/ontologies/main/Competition"/>
+    <dcterms:title xml:lang="en">London 2012 Summer Olympics</dcterms:title>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2012</dcterms:date>
+    <iptc:location rdf:resource="http://dbpedia.org/resource/London"/>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/2012_Summer_Olympics"/>
+  </rdf:Description>
+  <!-- ===== NUEVOS TÉRMINOS DEFINIDOS CON RDF SCHEMA ===== -->
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subClassOf rdf:resource="https://sportschema.org/ontologies/main/Event"/>
+    <rdfs:label xml:lang="en">Swimming event</rdfs:label>
+    <rdfs:label xml:lang="es">Prueba de natación</rdfs:label>
+    <rdfs:comment xml:lang="es">Prueba olímpica de natación definida por distancia, estilo, género y si es relevo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#stroke">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingEvent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    <rdfs:label xml:lang="en">stroke</rdfs:label>
+    <rdfs:label xml:lang="es">estilo</rdfs:label>
+    <rdfs:comment xml:lang="es">Estilo de nado de la prueba (recurso de DBpedia).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#rawResult">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingResult"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+    <rdfs:label xml:lang="en">raw result</rdfs:label>
+    <rdfs:label xml:lang="es">resultado original</rdfs:label>
+    <rdfs:comment xml:lang="es">Valor de la columna Results tal y como aparece en la fuente.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#sourceRowIndex">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingResult"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="en">source row index</rdfs:label>
+    <rdfs:label xml:lang="es">índice de fila</rdfs:label>
+    <rdfs:comment xml:lang="es">Índice de la fila en la tabla origen de Kaggle.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingResult">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subClassOf rdf:resource="https://sportschema.org/ontologies/main/CompetitorParticipation"/>
+    <rdfs:label xml:lang="en">Swimming result</rdfs:label>
+    <rdfs:label xml:lang="es">Resultado de natación</rdfs:label>
+    <rdfs:comment xml:lang="es">Participación de un nadador o equipo en una prueba, con su tiempo y puesto.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#isRelay">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingEvent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="en">is relay</rdfs:label>
+    <rdfs:label xml:lang="es">es relevo</rdfs:label>
+    <rdfs:comment xml:lang="es">Indica si la prueba es de relevos (columna Relay?).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#resultTime">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingResult"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#duration"/>
+    <rdfs:label xml:lang="en">result time</rdfs:label>
+    <rdfs:label xml:lang="es">tiempo</rdfs:label>
+    <rdfs:comment xml:lang="es">Marca obtenida normalizada como xsd:duration.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#countryCode">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="https://sportschema.org/ontologies/main/Team"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+    <rdfs:label xml:lang="en">country code</rdfs:label>
+    <rdfs:label xml:lang="es">código de país</rdfs:label>
+    <rdfs:comment xml:lang="es">Código olímpico (COI) de tres letras del equipo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#distanceInMeters">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingEvent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="en">distance in meters</rdfs:label>
+    <rdfs:label xml:lang="es">distancia en metros</rdfs:label>
+    <rdfs:comment xml:lang="es">Distancia de la prueba expresada en metros.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#representsTeam">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <rdfs:range rdf:resource="https://sportschema.org/ontologies/main/Team"/>
+    <rdfs:label xml:lang="en">represents team</rdfs:label>
+    <rdfs:label xml:lang="es">representa a</rdfs:label>
+    <rdfs:comment xml:lang="es">Equipo nacional al que representa el deportista.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.urjc.es/mads/olympicswimming/ontology#eventGender">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+    <rdfs:domain rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology#SwimmingEvent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+    <rdfs:label xml:lang="en">event gender</rdfs:label>
+    <rdfs:label xml:lang="es">categoría de género</rdfs:label>
+    <rdfs:comment xml:lang="es">Categoría de la prueba (Men / Women).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.urjc.es/mads/olympicswimming/ontology"/>
+  </rdf:Description>
+</rdf:RDF>
