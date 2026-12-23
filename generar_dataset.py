@@ -12,8 +12,7 @@ Filas anotadas:
   2) London 2012 - 800m Freestyle - Women - Mireia Belmonte - Rank 2
 
 Ontologías reutilizadas: RDF, RDFS, OWL, XSD, FOAF, Dublin Core (dcterms),
-IPTC Sport Schema y la ontología de DBpedia. Enlaces (linked data) a DBpedia
-(en y es). Los términos nuevos se definen con RDF Schema y se añaden al
+IPTC Sport Schema y la ontología de DBpedia. Enlaces (linked data) a DBpedia. Los términos nuevos se definen con RDF Schema y se añaden al
 final del fichero RDF/XML.
 
 Uso:  python generar_dataset.py [ruta_csv] [fichero_salida]
@@ -36,7 +35,6 @@ OS = Namespace(BASE + "ontology#")           # términos nuevos (RDF Schema)
 IPTC = Namespace("https://sportschema.org/ontologies/main/")
 DBR = Namespace("http://dbpedia.org/resource/")
 DBO = Namespace("http://dbpedia.org/ontology/")
-ESDBR = Namespace("http://es.dbpedia.org/resource/")
 
 KAGGLE = URIRef("https://www.kaggle.com/code/offvarun/olympicswimming")
 
@@ -95,7 +93,7 @@ def nuevo_grafo():
     g = Graph()
     for p, ns in [("rdf", RDF), ("rdfs", RDFS), ("owl", OWL), ("xsd", XSD),
                   ("foaf", FOAF), ("dcterms", DCTERMS), ("iptc", IPTC),
-                  ("dbr", DBR), ("dbo", DBO), ("esdbr", ESDBR),
+                  ("dbr", DBR), ("dbo", DBO),
                   ("os", OS), ("data", DATA)]:
         g.bind(p, ns)
     return g
@@ -127,8 +125,7 @@ def anotar_datos(filas):
         g.add((atleta, FOAF.gender, Literal("female" if genero == "Women" else "male")))
         g.add((atleta, OS.representsTeam, equipo))
         g.add((atleta, OWL.sameAs, DBR[slug(f["Athlete"])]))
-        g.add((atleta, OWL.sameAs, ESDBR[slug(f["Athlete"])]))
-
+       
         # --- Juegos Olímpicos (competición) y sede
         juegos = DATA[f"games/{slug(sede)}{anyo}"]
         g.add((juegos, RDF.type, IPTC.Competition))
@@ -156,7 +153,7 @@ def anotar_datos(filas):
         g.add((res, RDF.type, OS.SwimmingResult))
         g.add((res, IPTC.participationBy, atleta))
         g.add((res, IPTC.participationIn, prueba))
-        g.add((res, IPTC.rank, Literal(int(f["Rank"]), datatype=XSD.integer)))
+        g.add((res, IPTC.rank, Literal(int(f["Rank"]), datatype=XSD.string)))
         g.add((res, OS.resultTime, Literal(a_duracion(f["Results"]), datatype=XSD.duration)))
         g.add((res, OS.rawResult, Literal(f["Results"])))
         g.add((res, OS.sourceRowIndex, Literal(idx, datatype=XSD.integer)))
